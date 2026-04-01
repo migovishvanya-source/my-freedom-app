@@ -1,0 +1,12 @@
+{
+  "name": "AI-First Developer",
+  "short_name": "AI-First",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#070A12",
+  "theme_color": "#070A12",
+  "description": "AI-First Developer: MVP за 24 години та ШІ-автоматизація.",
+  "lang": "uk",
+  "orientation": "portrait",
+  "categories": ["business", "productivity", "developer-tools"]
+}

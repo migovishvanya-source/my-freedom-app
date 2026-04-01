@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI-First Developer — сайт-візитка</title>
+    <meta name="description" content="AI-First Developer: MVP за 24 години, ШІ-автоматизація, швидкі прототипи та інтеграції.">
+    <meta name="theme-color" content="#070A12">
+    <link rel="manifest" href="manifest.json">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'ui-sans-serif', 'system-ui'],
+            },
+            colors: {
+              ink: {
+                950: '#070A12',
+                900: '#0B1020',
+                850: '#0F1630',
+              }
+            }
+          }
+        }
+      }
+    </script>
+</head>
+<body class="dark">
+  <a class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-xl focus:bg-white/10 focus:px-4 focus:py-2 focus:text-white focus:ring-2 focus:ring-white/30" href="#content">
+    Перейти до контенту
+  </a>
+
+  <div class="bg-aurora min-h-dvh text-white selection:bg-fuchsia-500/30 selection:text-white">
+    <header class="sticky top-0 z-40 border-b border-white/10 bg-ink-950/60 backdrop-blur-xl">
+      <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-4 sm:px-6">
+        <div class="flex items-center gap-3">
+          <div class="h-10 w-10 rounded-2xl bg-white/5 ring-1 ring-white/10 grid place-items-center">
+            <span class="text-sm font-semibold tracking-tight">AI</span>
+          </div>
+          <div class="leading-tight">
+            <div class="text-sm font-medium text-white/90">AI-First Developer</div>
+            <div class="text-xs text-white/50">Build fast. Ship clean.</div>
+          </div>
+        </div>
+
+        <nav class="hidden items-center gap-6 text-sm text-white/70 sm:flex">
+          <a class="hover:text-white transition" href="#services">Послуги</a>
+          <a class="hover:text-white transition" href="#process">Процес</a>
+          <a class="hover:text-white transition" href="#faq">FAQ</a>
+        </nav>
+
+        <div class="flex items-center gap-3">
+          <a id="tgTop"
+             class="group inline-flex items-center justify-center gap-2 rounded-2xl bg-white/10 px-4 py-2 text-sm font-semibold text-white ring-1 ring-white/15 hover:bg-white/15 hover:ring-white/25 transition"
+             href="https://t.me/Migovich_V18"
+             target="_blank" rel="noreferrer">
+            <span class="opacity-90 group-hover:opacity-100 transition">Написати в Telegram</span>
+            <span class="inline-block translate-x-0 group-hover:translate-x-0.5 transition">→</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="content">
+      <section class="relative mx-auto max-w-6xl px-4 pb-10 pt-14 sm:px-6 sm:pb-16 sm:pt-20">
+        <div class="pointer-events-none absolute inset-0 overflow-hidden">
+          <div class="absolute -left-40 -top-40 h-[520px] w-[520px] rounded-full bg-fuchsia-500/15 blur-3xl"></div>
+          <div class="absolute -right-40 -top-56 h-[620px] w-[620px] rounded-full bg-cyan-400/15 blur-3xl"></div>
+        </div>
+
+        <div class="relative">
+          <div class="inline-flex items-center gap-2 rounded-full bg-white/5 px-4 py-2 text-xs text-white/70 ring-1 ring-white/10">
+            <span class="h-2 w-2 rounded-full bg-emerald-400/90 shadow-[0_0_24px_rgba(52,211,153,.65)]"></span>
+            Вільний слот на найближчі 7 днів
+          </div>
+
+          <h1 class="mt-5 text-balance text-4xl font-semibold tracking-tight sm:text-6xl">
+            Роблю <span class="text-transparent bg-clip-text bg-gradient-to-r from-cyan-300 via-fuchsia-300 to-emerald-300">AI‑продукти</span>, які приносять результат
+          </h1>
+          <p class="mt-5 max-w-2xl text-pretty text-base text-white/70 sm:text-lg">
+            Швидкі MVP, ШІ‑автоматизація та інтеграції. Мінімум “води”, максимум імпакту: чіткий scope, швидка доставка, прозорий прогрес.
+          </p>
+
+          <div class="mt-8 flex flex-wrap items-center gap-3">
+            <a id="tgHero"
+               class="inline-flex items-center justify-center gap-2 rounded-2xl bg-gradient-to-r from-cyan-400/90 via-fuchsia-400/90 to-emerald-400/90 px-5 py-3 text-sm font-semibold text-ink-950 shadow-[0_16px_60px_rgba(56,189,248,.18)] hover:shadow-[0_18px_80px_rgba(232,121,249,.22)] transition"
+               href="https://t.me/Migovich_V18"
+               target="_blank" rel="noreferrer">
+              Обговорити задачу
+              <span aria-hidden="true" class="inline-block">↗</span>
+            </a>
+            <a class="inline-flex items-center justify-center gap-2 rounded-2xl bg-white/5 px-5 py-3 text-sm font-semibold text-white ring-1 ring-white/10 hover:bg-white/10 hover:ring-white/20 transition"
+               href="#services">
+              Подивитись послуги
+            </a>
+            <div class="ml-0 flex items-center gap-3 text-xs text-white/55 sm:ml-2">
+              <div class="rounded-xl bg-white/5 px-3 py-2 ring-1 ring-white/10">Response: 1–3 год</div>
+              <div class="rounded-xl bg-white/5 px-3 py-2 ring-1 ring-white/10">UA / EN</div>
+            </div>
+          </div>
+
+          <div class="mt-10 grid gap-4 sm:grid-cols-3">
+            <div class="rounded-3xl bg-white/5 p-5 ring-1 ring-white/10">
+              <div class="text-sm font-semibold">Продуктове мислення</div>
+              <div class="mt-1 text-sm text-white/60">Конвертуємо вимоги в метрики та UX.</div>
+            </div>
+            <div class="rounded-3xl bg-white/5 p-5 ring-1 ring-white/10">
+              <div class="text-sm font-semibold">Інженерна дисципліна</div>
+              <div class="mt-1 text-sm text-white/60">Надійність, тестованість, швидкість.</div>
+            </div>
+            <div class="rounded-3xl bg-white/5 p-5 ring-1 ring-white/10">
+              <div class="text-sm font-semibold">AI‑First delivery</div>
+              <div class="mt-1 text-sm text-white/60">Використовую ШІ там, де це дає кратний ефект.</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="services" class="mx-auto max-w-6xl px-4 py-10 sm:px-6 sm:py-14">
+        <div class="flex items-end justify-between gap-6">
+          <div>
+            <h2 class="text-2xl font-semibold tracking-tight sm:text-3xl">Послуги</h2>
+            <p class="mt-2 max-w-2xl text-sm text-white/65 sm:text-base">
+              Дві найчастіші задачі, з якими приходять: швидко запустити MVP або прибрати ручну рутину через ШІ‑автоматизацію.
+            </p>
+          </div>
+        </div>
+
+        <div class="mt-8 grid gap-5 lg:grid-cols-2">
+          <article class="service-card group relative overflow-hidden rounded-[28px] bg-white/5 p-6 ring-1 ring-white/10 transition will-change-transform hover:bg-white/7 sm:p-8" data-reveal>
+            <div class="pointer-events-none absolute inset-0 opacity-0 group-hover:opacity-100 transition">
+              <div class="absolute -left-24 -top-24 h-64 w-64 rounded-full bg-cyan-400/25 blur-3xl"></div>
+              <div class="absolute -right-24 -bottom-24 h-64 w-64 rounded-full bg-emerald-400/15 blur-3xl"></div>
+            </div>
+
+            <div class="relative">
+              <div class="flex items-start justify-between gap-5">
+                <div>
+                  <div class="inline-flex items-center gap-2 rounded-full bg-white/5 px-3 py-1 text-xs text-white/70 ring-1 ring-white/10">
+                    <span class="h-1.5 w-1.5 rounded-full bg-cyan-300"></span>
+                    Fast MVP
+                  </div>
+                  <h3 class="mt-4 text-xl font-semibold tracking-tight">MVP за 24 години</h3>
+                  <p class="mt-2 text-sm text-white/65">
+                    Коли треба швидко перевірити гіпотезу: landing + backoffice/інтеграції + базова аналітика.
+                  </p>
+                </div>
+                <div class="shrink-0 rounded-2xl bg-gradient-to-br from-cyan-400/25 to-fuchsia-400/10 p-3 ring-1 ring-white/10">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" class="text-cyan-200">
+                    <path d="M12 6v6l4 2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" stroke="currentColor" stroke-width="2"/>
+                  </svg>
+                </div>
+              </div>
+
+              <ul class="mt-6 space-y-2 text-sm text-white/70">
+                <li class="flex gap-2"><span class="mt-1 h-1.5 w-1.5 rounded-full bg-white/40"></span>Scope за 30 хв (чіткий план)</li>
+                <li class="flex gap-2"><span class="mt-1 h-1.5 w-1.5 rounded-full bg-white/40"></span>Дизайн “стартап‑рівня” + адаптив</li>
+                <li class="flex gap-2"><span class="mt-1 h-1.5 w-1.5 rounded-full bg-white/40"></span>Інтеграції: forms / CRM / оплатa / email</li>
+              </ul>
+
+              <div class="mt-7 flex flex-wrap items-center gap-3">
+                <a class="inline-flex items-center gap-2 rounded-2xl bg-white/10 px-4 py-2 text-sm font-semibold text-white ring-1 ring-white/15 hover:bg-white/15 transition"
+                   href="https://t.me/your_username"
+                   target="_blank" rel="noreferrer">
+                  Хочу MVP
+                  <span class="inline-block translate-x-0 group-hover:translate-x-0.5 transition">→</span>
+                </a>
+                <span class="text-xs text-white/45">Зазвичай: 24–72 год залежно від інтеграцій</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="service-card group relative overflow-hidden rounded-[28px] bg-white/5 p-6 ring-1 ring-white/10 transition will-change-transform hover:bg-white/7 sm:p-8" data-reveal>
+            <div class="pointer-events-none absolute inset-0 opacity-0 group-hover:opacity-100 transition">
+              <div class="absolute -left-28 -bottom-24 h-72 w-72 rounded-full bg-fuchsia-500/20 blur-3xl"></div>
+              <div class="absolute -right-24 -top-24 h-64 w-64 rounded-full bg-cyan-400/15 blur-3xl"></div>
+            </div>
+
+            <div class="relative">
+              <div class="flex items-start justify-between gap-5">
+                <div>
+                  <div class="inline-flex items-center gap-2 rounded-full bg-white/5 px-3 py-1 text-xs text-white/70 ring-1 ring-white/10">
+                    <span class="h-1.5 w-1.5 rounded-full bg-fuchsia-300"></span>
+                    Automation
+                  </div>
+                  <h3 class="mt-4 text-xl font-semibold tracking-tight">ШІ‑автоматизація</h3>
+                  <p class="mt-2 text-sm text-white/65">
+                    Прибираю ручну роботу: обробка лідів, саппорт, контент‑пайплайни, внутрішні інструменти, RAG‑пошук по знаннях.
+                  </p>
+                </div>
+                <div class="shrink-0 rounded-2xl bg-gradient-to-br from-fuchsia-400/25 to-emerald-400/10 p-3 ring-1 ring-white/10">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" class="text-fuchsia-200">
+                    <path d="M12 2l1.7 4.6L18 8.3l-4.3 1.7L12 14l-1.7-4L6 8.3l4.3-1.7L12 2Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                    <path d="M6 14l.9 2.4L9 17.3l-2.1.9L6 20l-.9-1.8L3 17.3l2.1-.9L6 14Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                    <path d="M18 13l1.2 3.2 2.8 1.1-2.8 1.1L18 21l-1.2-2.6-2.8-1.1 2.8-1.1L18 13Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                  </svg>
+                </div>
+              </div>
+
+              <div class="mt-6 grid gap-3 sm:grid-cols-2">
+                <div class="rounded-2xl bg-white/5 p-4 ring-1 ring-white/10">
+                  <div class="text-sm font-semibold">Аудит процесу</div>
+                  <div class="mt-1 text-sm text-white/60">Де найбільша економія часу/грошей.</div>
+                </div>
+                <div class="rounded-2xl bg-white/5 p-4 ring-1 ring-white/10">
+                  <div class="text-sm font-semibold">MVP автоматизації</div>
+                  <div class="mt-1 text-sm text-white/60">Швидкий прототип + вимірювання.</div>
+                </div>
+                <div class="rounded-2xl bg-white/5 p-4 ring-1 ring-white/10">
+                  <div class="text-sm font-semibold">Інтеграції</div>
+                  <div class="mt-1 text-sm text-white/60">CRM, Notion, Sheets, Slack, email.</div>
+                </div>
+                <div class="rounded-2xl bg-white/5 p-4 ring-1 ring-white/10">
+                  <div class="text-sm font-semibold">RAG / агентні флоу</div>
+                  <div class="mt-1 text-sm text-white/60">Пошук по документації/базі знань.</div>
+                </div>
+              </div>
+
+              <div class="mt-7 flex flex-wrap items-center gap-3">
+                <a class="inline-flex items-center gap-2 rounded-2xl bg-white/10 px-4 py-2 text-sm font-semibold text-white ring-1 ring-white/15 hover:bg-white/15 transition"
+                   href="https://t.me/Migovich_V18"
+                   target="_blank" rel="noreferrer">
+                  Хочу автоматизацію
+                  <span class="inline-block translate-x-0 group-hover:translate-x-0.5 transition">→</span>
+                </a>
+                <span class="text-xs text-white/45">Швидкий win: 2–5 днів до першого результату</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="process" class="mx-auto max-w-6xl px-4 py-10 sm:px-6 sm:py-14">
+        <div class="rounded-[32px] bg-gradient-to-b from-white/7 to-white/3 ring-1 ring-white/10">
+          <div class="grid gap-8 p-6 sm:p-10 lg:grid-cols-3">
+            <div class="lg:col-span-1">
+              <h2 class="text-2xl font-semibold tracking-tight sm:text-3xl">Як працюємо</h2>
+              <p class="mt-2 text-sm text-white/65 sm:text-base">
+                Легкий процес без бюрократії — але з дисципліною доставки.
+              </p>
+              <div class="mt-6">
+                <a class="inline-flex items-center justify-center gap-2 rounded-2xl bg-white/10 px-5 py-3 text-sm font-semibold text-white ring-1 ring-white/15 hover:bg-white/15 transition"
+                   href="https://t.me/Migovich_V18"
+                   target="_blank" rel="noreferrer">
+                  Пінг в Telegram
+                  <span aria-hidden="true">→</span>
+                </a>
+              </div>
+            </div>
+
+            <ol class="lg:col-span-2 grid gap-4 sm:grid-cols-3">
+              <li class="rounded-3xl bg-white/5 p-5 ring-1 ring-white/10">
+                <div class="text-xs text-white/55">01</div>
+                <div class="mt-2 text-sm font-semibold">Scope & ризики</div>
+                <div class="mt-1 text-sm text-white/60">Фіксуємо “що саме”, критерії success, інтеграції.</div>
+              </li>
+              <li class="rounded-3xl bg-white/5 p-5 ring-1 ring-white/10">
+                <div class="text-xs text-white/55">02</div>
+                <div class="mt-2 text-sm font-semibold">Build</div>
+                <div class="mt-1 text-sm text-white/60">Швидко збираю, показую демо, ітерації.</div>
+              </li>
+              <li class="rounded-3xl bg-white/5 p-5 ring-1 ring-white/10">
+                <div class="text-xs text-white/55">03</div>
+                <div class="mt-2 text-sm font-semibold">Ship</div>
+                <div class="mt-1 text-sm text-white/60">Деплой, аналітика, хендовер, підтримка.</div>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <section id="faq" class="mx-auto max-w-6xl px-4 py-10 sm:px-6 sm:py-14">
+        <h2 class="text-2xl font-semibold tracking-tight sm:text-3xl">FAQ</h2>
+        <div class="mt-6 grid gap-4 lg:grid-cols-3">
+          <details class="rounded-3xl bg-white/5 p-5 ring-1 ring-white/10">
+            <summary class="cursor-pointer list-none text-sm font-semibold text-white/90">Які технології?</summary>
+            <p class="mt-2 text-sm text-white/65">Під задачу: веб (Next/React), бек (Node/Python), інтеграції, LLM‑пайплайни. Тут — чистий HTML + Tailwind для швидкого старту.</p>
+          </details>
+          <details class="rounded-3xl bg-white/5 p-5 ring-1 ring-white/10">
+            <summary class="cursor-pointer list-none text-sm font-semibold text-white/90">Що потрібно від мене?</summary>
+            <p class="mt-2 text-sm text-white/65">Ціль, хто користувач, приклади конкурентів/референсів, доступи до сервісів (якщо є інтеграції).</p>
+          </details>
+          <details class="rounded-3xl bg-white/5 p-5 ring-1 ring-white/10">
+            <summary class="cursor-pointer list-none text-sm font-semibold text-white/90">Як оцінюється вартість?</summary>
+            <p class="mt-2 text-sm text-white/65">Фікс‑прайс по scope або погодинно. Після 10–15 хв синку дам точний діапазон.</p>
+          </details>
+        </div>
+      </section>
+
+      <section class="mx-auto max-w-6xl px-4 pb-16 pt-6 sm:px-6">
+        <div class="rounded-[32px] bg-gradient-to-r from-cyan-400/15 via-fuchsia-400/15 to-emerald-400/15 p-[1px]">
+          <div class="rounded-[31px] bg-ink-950/60 p-6 ring-1 ring-white/10 sm:p-10">
+            <div class="flex flex-col items-start justify-between gap-6 sm:flex-row sm:items-center">
+              <div>
+                <h2 class="text-2xl font-semibold tracking-tight sm:text-3xl">Готові запуститись швидко?</h2>
+                <p class="mt-2 text-sm text-white/65 sm:text-base">Киньте 2–3 речення в Telegram — я відповім із наступними кроками.</p>
+              </div>
+              <a class="inline-flex w-full items-center justify-center gap-2 rounded-2xl bg-white px-6 py-3 text-sm font-semibold text-ink-950 hover:bg-white/90 transition sm:w-auto"
+                 href="https://t.me/Migovich_V18"
+                 target="_blank" rel="noreferrer">
+                Написати в Telegram
+                <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="border-t border-white/10 bg-ink-950/50">
+      <div class="mx-auto flex max-w-6xl flex-col gap-3 px-4 py-8 text-sm text-white/55 sm:flex-row sm:items-center sm:justify-between sm:px-6">
+        <div>© <span id="year"></span> AI-First Developer</div>
+        <div class="flex items-center gap-4">
+          <a class="hover:text-white transition" href="#services">Послуги</a>
+          <a class="hover:text-white transition" href="#process">Процес</a>
+          <a class="hover:text-white transition" href="https://t.me/Migovich_V18" target="_blank" rel="noreferrer">Telegram</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
